@@ -10,6 +10,7 @@ A curated list of awesome JSON datasets that don't require authentication.
 * [Climate](#climate)
 * [Crime](#crime)
 * [Currency](#currency)
+* [Finance](#finance)
 * [Food](#food)
 * [Gaming](#gaming)
 * [GitHub API](#github-api)
@@ -55,6 +56,9 @@ A curated list of awesome JSON datasets that don't require authentication.
 * [Exchange Rate API](https://www.exchangerate-api.com)
   * [USD](https://api.exchangerate-api.com/v4/latest/USD)
   * [GBP](https://api.exchangerate-api.com/v4/latest/GBP)
+
+## Finance
+* [SMB & Lower-Middle-Market M&A Multiples](https://exitvalue.ai/data/multiples.json)
 
 ## Food
 * [FDA product recalls](https://api.fda.gov/food/enforcement.json)
